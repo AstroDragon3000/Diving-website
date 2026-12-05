@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Metropolitan SubAqua Club - dive courses, experiences and photo gallery">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <script src="js/main.js" defer></script>
+    <title>Experience | Metropolitan SubAqua Club</title>
+</head>
+<body>
+	<header>
+		<div class="topnav" id="myTopnav">
+			<a href="index.html">SubAquaClub</a><a href="courses.html">Courses</a><a href="experience.html" class="active">Experience</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
+			<a href="javascript:void(0);" class="icon" onclick="myFunction()" aria-label="Menu"><i class="fa fa-bars"></i></a>
+		</div>
+	</header>
+	<main class="wrap">
+		<h1>Experience</h1>
+		<p class="lead">Guided dives and club days for certified divers.</p>
+		<section class="listing">
+			<form class="filters" id="filters" onsubmit="return false">
+				<label for="f-age">Min age</label>
+				<input type="number" id="f-age" min="0" placeholder="Your age">
+				<label for="f-cost">Max cost (&pound;)</label>
+				<input type="number" id="f-cost" min="0" placeholder="e.g. 200">
+				<label for="f-spec">Speciality</label>
+				<div class="spec-row"><select id="f-spec"><option value="">Any</option><option value="Blue water">Blue water</option><option value="Night">Night</option><option value="Social">Social</option><option value="Wrecks">Wrecks</option></select><button type="button" id="f-clear" title="Clear all filters" aria-label="Clear all filters">X</button></div>
+				<label for="f-exp">Min experience (dives)</label>
+				<input type="number" id="f-exp" min="0" placeholder="Dives you have done">
+				<label for="f-len">Max length (hours)</label>
+				<input type="number" id="f-len" min="0" placeholder="e.g. 2">
+			</form>
+			<div class="cards" id="cards">
+				<article class="card" data-age="14" data-cost="85" data-exp="10" data-length="6" data-spec="Wrecks">
+					<a href="experience-wreck-explorer.html"><img src="images/exp-wreck-explorer.svg" alt="Wreck Explorer"></a>
+					<h3>Wreck Explorer</h3>
+					<div class="pill-row"><span class="pill">Min age: 14+</span><span class="pill">Cost: &pound;85</span></div>
+					<span class="pill">Min experience: 10 dives</span>
+					<span class="pill">Length: 6 hours</span>
+					<a class="btn btn-accent" href="experience-wreck-explorer.html">Details</a>
+				</article>
+				<article class="card" data-age="14" data-cost="75" data-exp="20" data-length="6" data-spec="Blue water">
+					<a href="experience-blue-water-drift.html"><img src="images/exp-blue-water-drift.svg" alt="Blue Water Drift"></a>
+					<h3>Blue Water Drift</h3>
+					<div class="pill-row"><span class="pill">Min age: 14+</span><span class="pill">Cost: &pound;75</span></div>
+					<span class="pill">Min experience: 20 dives</span>
+					<span class="pill">Length: 6 hours</span>
+					<a class="btn btn-accent" href="experience-blue-water-drift.html">Details</a>
+				</article>
+				<article class="card" data-age="14" data-cost="55" data-exp="15" data-length="3" data-spec="Night">
+					<a href="experience-night-dive.html"><img src="images/exp-night-dive.svg" alt="Night Dive"></a>
+					<h3>Night Dive</h3>
+					<div class="pill-row"><span class="pill">Min age: 14+</span><span class="pill">Cost: &pound;55</span></div>
+					<span class="pill">Min experience: 15 dives</span>
+					<span class="pill">Length: 3 hours</span>
+					<a class="btn btn-accent" href="experience-night-dive.html">Details</a>
+				</article>
+				<article class="card" data-age="12" data-cost="35" data-exp="5" data-length="4" data-spec="Social">
+					<a href="experience-dive-buddies-social.html"><img src="images/exp-dive-buddies-social.svg" alt="Dive Buddies Social"></a>
+					<h3>Dive Buddies Social</h3>
+					<div class="pill-row"><span class="pill">Min age: 12+</span><span class="pill">Cost: &pound;35</span></div>
+					<span class="pill">Min experience: 5 dives</span>
+					<span class="pill">Length: 4 hours</span>
+					<a class="btn btn-accent" href="experience-dive-buddies-social.html">Details</a>
+				</article>
+				<p class="empty" id="empty" hidden>Nothing matches those filters. Try clearing one.</p>
+			</div>
+		</section>
+	</main>
+	<footer>
+		<div class="info-strip">PADI-aligned training <span>&bull;</span> Small groups <span>&bull;</span> Local dive trips <span>&bull;</span> <a href="mailto:hello@MetropolitanSubAquaClub.com">hello@MetropolitanSubAquaClub.com</a></div>
+		<p class="copyright">Copyright &copy; 2024-25 Jensen Davis</p>
+	</footer>
+</body>
+</html>
